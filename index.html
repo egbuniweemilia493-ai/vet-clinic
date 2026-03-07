@@ -1,0 +1,856 @@
+np
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/paw.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="PawCare Veterinary Clinic — Premium, compassionate pet care for every stage of your pet's life. Book an appointment today." />
+  <title>PawCare Vet — Premium Pet Healthcare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" role="navigation" aria-label="Main Navigation">
+      <a href="#home" class="brand" aria-label="PawCare Home">
+        <div class="brand-icon">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="20" fill="#2D6A4F" />
+            <ellipse cx="14" cy="14" rx="3.5" ry="4.5" fill="white" opacity="0.9" />
+            <ellipse cx="26" cy="14" rx="3.5" ry="4.5" fill="white" opacity="0.9" />
+            <ellipse cx="10" cy="21" rx="3" ry="4" fill="white" opacity="0.9" />
+            <ellipse cx="30" cy="21" rx="3" ry="4" fill="white" opacity="0.9" />
+            <ellipse cx="20" cy="27" rx="7" ry="6" fill="white" opacity="0.9" />
+          </svg>
+        </div>
+        <span class="brand-name">PawCare <span class="brand-accent">Vet</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="menubar">
+        <li role="none"><a href="#services" role="menuitem">Services</a></li>
+        <li role="none"><a href="#team" role="menuitem">Our Team</a></li>
+        <li role="none"><a href="#about" role="menuitem">About Us</a></li>
+        <li role="none"><a href="#testimonials" role="menuitem">Reviews</a></li>
+        <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:+15551234567" class="nav-phone" aria-label="Call us">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+          </svg>
+          (555) 123-4567
+        </a>
+        <a href="#book" class="btn btn-primary btn-sm" id="nav-book-btn">Book Appointment</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#team" class="mobile-link">Our Team</a></li>
+      <li><a href="#about" class="mobile-link">About Us</a></li>
+      <li><a href="#testimonials" class="mobile-link">Reviews</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+      <li><a href="#book" class="btn btn-primary mobile-book">Book Appointment</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-bg">
+        <div class="hero-gradient"></div>
+        <div class="hero-shapes">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+        </div>
+        <div class="floating-paws" aria-hidden="true">
+          <span class="fp fp1">🐾</span>
+          <span class="fp fp2">🐾</span>
+          <span class="fp fp3">🐾</span>
+          <span class="fp fp4">🐾</span>
+        </div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+            </svg>
+            Voted #1 Vet in the City — 2024
+          </div>
+          <h1 class="hero-title">
+            Compassionate Care<br />
+            <span class="text-accent">Your Pets Deserve</span>
+          </h1>
+          <p class="hero-subtitle">
+            Where modern veterinary medicine meets genuine compassion.
+            We treat every pet like our own — with expertise, warmth, and the latest medical technology.
+          </p>
+          <div class="hero-ctas">
+            <a href="#book" class="btn btn-primary btn-lg" id="hero-book-btn">
+              Book an Appointment
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#services" class="btn btn-ghost btn-lg">
+              Explore Services
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>4,800+</strong>
+              <span>Happy Patients</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <strong>15+</strong>
+              <span>Years of Care</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <strong>98%</strong>
+              <span>Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-wrapper">
+            <div class="hero-image-container">
+              <img src="/hero_vet.png" alt="Friendly professional veterinarian with happy pets">
+            </div>
+            <div class="hero-card hero-card-status">
+              <div class="status-dot"></div>
+              <div>
+                <strong>Open Now</strong>
+                <span>Mon–Sat · 8am–7pm</span>
+              </div>
+            </div>
+            <div class="hero-card hero-card-review">
+              <div class="review-stars">★★★★★</div>
+              <p>"Best vet we've ever had."</p>
+              <small>— Sarah M., dog owner</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll to explore</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ===== TRUST BAR ===== -->
+    <section class="trust-bar" aria-label="Credentials and Associations">
+      <div class="container trust-bar-inner">
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          </svg>
+          AAHA Accredited
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 8v4l3 3" />
+          </svg>
+          24/7 Emergency Line
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+            <polyline points="22 4 12 14.01 9 11.01" />
+          </svg>
+          Fear-Free Certified
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+          </svg>
+          Same-Day Appointments
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+          </svg>
+          All Breeds Welcome
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">What We Offer</div>
+          <h2 id="services-heading">Comprehensive Pet Care<br /><span class="text-accent">Under One Roof</span></h2>
+          <p class="section-sub">From routine wellness checks to advanced surgical procedures — your pet's health is our
+            full-time commitment.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" tabindex="0">
+            <div class="service-icon service-icon--green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path
+                  d="M4.5 6.375a4.125 4.125 0 118.25 0 4.125 4.125 0 01-8.25 0zM14.25 8.625a3.375 3.375 0 116.75 0 3.375 3.375 0 01-6.75 0zM1.5 19.125a7.125 7.125 0 0114.25 0v.003l-.001.119a.75.75 0 01-.363.63 13.067 13.067 0 01-6.761 1.873c-2.472 0-4.786-.684-6.76-1.873a.75.75 0 01-.364-.63l-.001-.122zM17.25 19.128l-.001.144a2.25 2.25 0 01-.233.96 10.088 10.088 0 005.06-1.01.75.75 0 00.42-.643 4.875 4.875 0 00-6.957-4.611 8.586 8.586 0 011.71 5.157v.003z" />
+              </svg>
+            </div>
+            <h3>Wellness Exams</h3>
+            <p>Annual and bi-annual check-ups to keep your pet thriving at every life stage with personalized preventive
+              care plans.</p>
+            <a href="#book" class="service-link">Learn more →</a>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <div class="service-icon service-icon--amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path
+                  d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+              </svg>
+            </div>
+            <h3>Vaccinations</h3>
+            <p>Core and lifestyle-based vaccine schedules tailored to your pet's age, species, and daily environment for
+              optimal protection.</p>
+            <a href="#book" class="service-link">Learn more →</a>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <div class="service-icon service-icon--rose">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <h3>Dental Care</h3>
+            <p>Professional cleanings, oral exams, and extractions by dental-specialized vets to prevent pain and
+              systemic disease.</p>
+            <a href="#book" class="service-link">Learn more →</a>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <div class="service-icon service-icon--teal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path
+                  d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18" />
+              </svg>
+            </div>
+            <h3>Surgery & Procedures</h3>
+            <p>State-of-the-art surgical suite for soft tissue, orthopedic, and routine procedures with full anesthetic
+              monitoring.</p>
+            <a href="#book" class="service-link">Learn more →</a>
+          </article>
+
+          <article class="service-card" tabindex="0">
+            <div class="service-icon service-icon--indigo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                <line x1="9" y1="9" x2="9.01" y2="9" />
+                <line x1="15" y1="9" x2="15.01" y2="9" />
+              </svg>
+            </div>
+            <h3>Diagnostics & Imaging</h3>
+            <p>In-house digital X-ray, ultrasound, and full laboratory panels for fast, accurate diagnoses when time
+              matters most.</p>
+            <a href="#book" class="service-link">Learn more →</a>
+          </article>
+
+          <article class="service-card service-card--featured" tabindex="0">
+            <div class="service-icon service-icon--red">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>Emergency Care</h3>
+            <p>Life-threatening situations can't wait. Our emergency team is equipped and ready — call us any time, day
+              or night.</p>
+            <a href="tel:+15551234567" class="service-link service-link--urgent">Call Emergency Line →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container about-inner">
+        <div class="about-visual">
+          <div class="about-image-wrapper">
+            <img src="/clinic_interior.png" alt="Modern upscale veterinary clinic interior">
+          </div>
+          <div class="about-badge-card">
+            <strong>Est. 2009</strong>
+            <span>15 Years of Care</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="section-badge">Our Story</div>
+          <h2 id="about-heading">We Started With a Simple<br /><span class="text-accent">Belief</span></h2>
+          <p class="about-lead">
+            Every pet deserves the same quality of care you'd want for any member of your family — medical expertise
+            delivered with genuine empathy.
+          </p>
+          <p>
+            Founded in 2009 by Dr. Amara Osei, PawCare Vet grew from a single-room practice into the city's most trusted
+            full-service animal hospital. We've invested in Fear-Free certification, state-of-the-art diagnostics, and a
+            team culture that genuinely loves animals.
+          </p>
+          <p>
+            We serve dogs, cats, rabbits, birds, and small exotic pets — and we believe every species deserves a
+            thoughtful, individualized approach to healthcare.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="af-icon">🏥</div>
+              <div>
+                <strong>Modern Facility</strong>
+                <span>5,000 sq ft of specialized care spaces</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="af-icon">🎓</div>
+              <div>
+                <strong>Expert Team</strong>
+                <span>Board-certified specialists on staff</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="af-icon">💚</div>
+              <div>
+                <strong>Fear-Free Certified</strong>
+                <span>Reducing pet anxiety at every visit</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#team" class="btn btn-primary">Meet Our Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TEAM SECTION ===== -->
+    <section class="team" id="team" aria-labelledby="team-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">The Experts</div>
+          <h2 id="team-heading">Meet the People Who<br /><span class="text-accent">Love Your Pets</span></h2>
+          <p class="section-sub">Our veterinarians and technicians combine elite medical training with an obvious
+            passion for animals.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card" tabindex="0">
+            <div class="team-avatar">
+              <img src="/team_amara.png" alt="Dr. Amara Osei">
+            </div>
+            <div class="team-info">
+              <h3>Dr. Amara Osei</h3>
+              <span class="team-role">Founder & Chief Veterinarian</span>
+              <p>DVM from Cornell, 18 years experience. Specialist in internal medicine and geriatric pet care.</p>
+              <div class="team-tags">
+                <span>Internal Medicine</span>
+                <span>Geriatrics</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card" tabindex="0">
+            <div class="team-avatar">
+              <img src="/team_marcus.png" alt="Dr. Marcus Wei">
+            </div>
+            <div class="team-info">
+              <h3>Dr. Marcus Wei</h3>
+              <span class="team-role">Surgical Specialist</span>
+              <p>Board-certified surgeon with advanced training in orthopedic and soft-tissue procedures.</p>
+              <div class="team-tags">
+                <span>Surgery</span>
+                <span>Orthopedics</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card" tabindex="0">
+            <div class="team-avatar">
+              <img src="/team_laila.png" alt="Dr. Laila Eriksen">
+            </div>
+            <div class="team-info">
+              <h3>Dr. Laila Eriksen</h3>
+              <span class="team-role">Exotic Animal Specialist</span>
+              <p>Specializing in rabbits, reptiles, birds, and small mammals — giving exotics the expert care they need.
+              </p>
+              <div class="team-tags">
+                <span>Exotics</span>
+                <span>Avian</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card" tabindex="0">
+            <div class="team-avatar">
+              <img src="/team_james.png" alt="Dr. James Tran">
+            </div>
+            <div class="team-info">
+              <h3>Dr. James Tran</h3>
+              <span class="team-role">Dentistry & Dermatology</span>
+              <p>Focused on oral health and skin conditions — addressing two of the most common quality-of-life issues
+                in pets.</p>
+              <div class="team-tags">
+                <span>Dentistry</span>
+                <span>Dermatology</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-badge">Kind Words</div>
+          <h2 id="testimonials-heading">What Pet Parents<br /><span class="text-accent">Say About Us</span></h2>
+        </div>
+
+        <div class="testimonials-track-wrapper">
+          <div class="testimonials-track" id="testimonials-track" role="list">
+            <article class="testimonial-card" role="listitem">
+              <div class="tc-stars">★★★★★</div>
+              <blockquote>"I was panicked when my dog Biscuit swallowed something. The team at PawCare had him stable
+                within an hour. I cannot thank them enough. They treated him like their own."</blockquote>
+              <div class="tc-author">
+                <div class="tc-avatar">KL</div>
+                <div>
+                  <strong>Karen L.</strong>
+                  <span>Golden Retriever owner · Verified patient</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card" role="listitem">
+              <div class="tc-stars">★★★★★</div>
+              <blockquote>"Dr. Eriksen is the first vet who truly understood my rabbit's needs. She explained
+                everything, was patient with my questions, and the follow-up care was exceptional."</blockquote>
+              <div class="tc-author">
+                <div class="tc-avatar">MR</div>
+                <div>
+                  <strong>Michael R.</strong>
+                  <span>Rabbit owner · 4 years as a patient</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card" role="listitem">
+              <div class="tc-stars">★★★★★</div>
+              <blockquote>"The Fear-Free approach made such a difference for my anxious cat. Luna actually seems calm
+                when we arrive now. The whole staff is wonderful — knowledgeable and kind."</blockquote>
+              <div class="tc-author">
+                <div class="tc-avatar">SP</div>
+                <div>
+                  <strong>Sofia P.</strong>
+                  <span>Cat owner · Referred 3 friends</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card" role="listitem">
+              <div class="tc-stars">★★★★★</div>
+              <blockquote>"Dr. Wei performed a complex knee surgery on my Lab and the results were incredible. She was
+                running after 6 weeks. I trusted these people with my best friend and they delivered."</blockquote>
+              <div class="tc-author">
+                <div class="tc-avatar">DH</div>
+                <div>
+                  <strong>David H.</strong>
+                  <span>Labrador owner · Surgical patient family</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card" role="listitem">
+              <div class="tc-stars">★★★★★</div>
+              <blockquote>"Switching to PawCare was the best decision I made for my senior dog Max. Dr. Osei's geriatric
+                care plan added two wonderful, quality years to his life. Forever grateful."</blockquote>
+              <div class="tc-author">
+                <div class="tc-avatar">AN</div>
+                <div>
+                  <strong>Alice N.</strong>
+                  <span>Senior dog owner · 6-year patient</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="testimonials-controls">
+          <button class="tc-btn" id="tc-prev" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <div class="tc-dots" id="tc-dots" role="tablist"></div>
+          <button class="tc-btn" id="tc-next" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BOOKING SECTION ===== -->
+    <section class="booking" id="book" aria-labelledby="book-heading">
+      <div class="container booking-inner">
+        <div class="booking-content">
+          <div class="section-badge section-badge--light">Quick &amp; Easy</div>
+          <h2 id="book-heading">Book Your Pet's<br /><span class="text-light-accent">Appointment Online</span></h2>
+          <p>Choose a service, pick a time, and we'll take care of the rest. Most appointments confirmed within 2 hours.
+          </p>
+          <ul class="booking-perks">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Same-day slots available
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Email and SMS reminders
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Digital intake forms
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              All species welcome
+            </li>
+          </ul>
+        </div>
+
+        <form class="booking-form" id="booking-form" novalidate aria-label="Appointment Booking Form">
+          <h3>Request an Appointment</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="owner-name">Your Name *</label>
+              <input type="text" id="owner-name" name="owner-name" placeholder="Jane Smith" required
+                autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="owner-phone">Phone Number *</label>
+              <input type="tel" id="owner-phone" name="owner-phone" placeholder="(555) 000-0000" required
+                autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pet-name">Pet's Name *</label>
+              <input type="text" id="pet-name" name="pet-name" placeholder="Buddy" required />
+            </div>
+            <div class="form-group">
+              <label for="pet-species">Species *</label>
+              <select id="pet-species" name="pet-species" required>
+                <option value="">Select species…</option>
+                <option value="dog">Dog</option>
+                <option value="cat">Cat</option>
+                <option value="rabbit">Rabbit</option>
+                <option value="bird">Bird</option>
+                <option value="reptile">Reptile</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service-type">Service Needed *</label>
+            <select id="service-type" name="service-type" required>
+              <option value="">Select a service…</option>
+              <option value="wellness">Wellness Exam</option>
+              <option value="vaccines">Vaccinations</option>
+              <option value="dental">Dental Care</option>
+              <option value="surgery">Surgery Consultation</option>
+              <option value="diagnostics">Diagnostics / Imaging</option>
+              <option value="emergency">Urgent/Emergency</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="preferred-date">Preferred Date</label>
+            <input type="date" id="preferred-date" name="preferred-date" />
+          </div>
+          <div class="form-group">
+            <label for="notes">Additional Notes</label>
+            <textarea id="notes" name="notes" placeholder="Tell us about your pet's symptoms or any other concerns…"
+              rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full" id="submit-booking-btn">
+            Request Appointment
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+          <p class="form-disclaimer">We'll confirm your appointment via phone or email within 2 hours during business
+            hours.</p>
+          <div class="form-success" id="form-success" aria-live="polite" hidden>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="16 12 12 16 8 12" />
+            </svg>
+            <strong>Request Received!</strong>
+            <p>We'll be in touch within 2 hours. Thank you for choosing PawCare Vet! 🐾</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <div class="section-header" style="text-align:left; max-width:none;">
+          <div class="section-badge">Find Us</div>
+          <h2 id="contact-heading">Visit PawCare <span class="text-accent">Vet</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details">
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <strong>Address</strong>
+                <p>742 Evergreen Terrace<br />Springfield, CA 90210</p>
+                <a href="https://maps.google.com" target="_blank" rel="noopener" class="inline-link">Get Directions
+                  →</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div>
+                <strong>Hours</strong>
+                <div class="hours-table">
+                  <span>Mon – Fri</span><span>8:00 AM – 7:00 PM</span>
+                  <span>Saturday</span><span>9:00 AM – 5:00 PM</span>
+                  <span>Sunday</span><span>Closed (Emergency only)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <strong>Phone</strong>
+                <p><a href="tel:+15551234567" class="inline-link">(555) 123-4567</a> — Main</p>
+                <p><a href="tel:+15559876543" class="inline-link">(555) 987-6543</a> — Emergency</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="cc-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:hello@pawcareVet.com" class="inline-link">hello@pawcareVet.com</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-placeholder" aria-label="Map showing clinic location" role="img">
+            <div class="map-inner">
+              <div class="map-pin">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="#2D6A4F">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                  <circle cx="12" cy="10" r="3" fill="white" />
+                </svg>
+              </div>
+              <p>PawCare Veterinary Clinic</p>
+              <small>742 Evergreen Terrace, Springfield CA</small>
+              <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary mt-sm">Open in
+                Maps</a>
+            </div>
+            <div class="map-grid" aria-hidden="true">
+              <div class="mg mg1"></div>
+              <div class="mg mg2"></div>
+              <div class="mg mg3"></div>
+              <div class="mg mg4"></div>
+              <div class="mg mg5"></div>
+              <div class="mg mg6"></div>
+              <div class="mg mg7"></div>
+              <div class="mg mg8"></div>
+              <div class="mg mg9"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand" aria-label="PawCare Home">
+          <div class="brand-icon brand-icon--sm">
+            <svg viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="20" fill="#2D6A4F" />
+              <ellipse cx="14" cy="14" rx="3.5" ry="4.5" fill="white" opacity="0.9" />
+              <ellipse cx="26" cy="14" rx="3.5" ry="4.5" fill="white" opacity="0.9" />
+              <ellipse cx="10" cy="21" rx="3" ry="4" fill="white" opacity="0.9" />
+              <ellipse cx="30" cy="21" rx="3" ry="4" fill="white" opacity="0.9" />
+              <ellipse cx="20" cy="27" rx="7" ry="6" fill="white" opacity="0.9" />
+            </svg>
+          </div>
+          <span class="brand-name">PawCare <span class="brand-accent">Vet</span></span>
+        </a>
+        <p class="footer-tagline">Caring for your companions<br />since 2009.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="#" aria-label="Google Reviews" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12.545 10.239v3.821h5.445c-.712 2.315-2.647 3.972-5.445 3.972a6.033 6.033 0 110-12.064c1.498 0 2.866.549 3.921 1.453l2.814-2.814A9.969 9.969 0 0012.545 2C7.021 2 2.543 6.477 2.543 12s4.478 10 10.002 10c8.396 0 10.249-7.85 9.426-11.748l-9.426-.013z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Wellness Exams</a></li>
+          <li><a href="#services">Vaccinations</a></li>
+          <li><a href="#services">Dental Care</a></li>
+          <li><a href="#services">Surgery</a></li>
+          <li><a href="#services">Diagnostics</a></li>
+          <li><a href="#services">Emergency Care</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Clinic</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#testimonials">Patient Reviews</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#book">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+15551234567">(555) 123-4567</a></li>
+          <li><a href="mailto:hello@pawcareVet.com">hello@pawcareVet.com</a></li>
+          <li>742 Evergreen Terrace</li>
+          <li>Springfield, CA 90210</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 PawCare Veterinary Clinic. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Emergency FAB -->
+  <a href="tel:+15559876543" class="emergency-fab" id="emergency-fab" aria-label="Call emergency line">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+    </svg>
+    <span class="fab-tooltip">Emergency: (555) 987-6543</span>
+  </a>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
